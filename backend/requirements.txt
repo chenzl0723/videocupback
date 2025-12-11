@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+yt-dlp
+moviepy
+openai
+google-generativeai
+python-dotenv
+httpx
+jinja2
+python-multipart
+sqlalchemy
+edge-tts
